@@ -170,7 +170,7 @@ fprintf(' Bit Accuracy: %6.2f%%\n', bit_accuracy);
 %% ------------------------------------------------------------------------
 % 8. MODEL EXPORT
 % -------------------------------------------------------------------------
-saveName = 'PSC_Accelerator.mat';
+saveName = 'NN_PSC.mat';
 
 stats.model_type       = 'Neural Accelerator';
 stats.training_date    = datetime('now');

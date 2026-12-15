@@ -1,28 +1,11 @@
-\# Code and Data for the PSC Paper
+# Code and Data for the PSC Paper
 
+This repository contains the MATLAB code and data accompanying the paper on Predictive Switching Control of stochastic gene regulatory networks.
 
+## Repository contents
 
-This repository contains the MATLAB code and data
+- `neural-acceleration/`: Dataset, training scripts, and neural network resources for the accelerated PSC implementation (Appendix A).
 
-associated with the paper on Predictive Switching
+- `case-studies/`: MATLAB implementations and initial distributions for the three case studies, including the PSC-MPC benchmark and neural-network-assisted PSC (Appendices A and B).
 
-Control of stochastic gene regulatory networks.
-
-
-
-\## Repository contents
-
-
-
-\- `neural-acceleration/`: Neural network-based acceleration
-
-&#x20; of PSC, including the dataset and training code
-
-&#x20; (Appendix A).
-
-
-
-\- `psc-vs-mpc/`: MATLAB implementations and data for
-
-&#x20; the comparison between PSC and MPC (Appendix B).
-
+Each directory contains a dedicated README with further details and execution instructions.
